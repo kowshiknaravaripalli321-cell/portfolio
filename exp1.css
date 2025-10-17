@@ -1,0 +1,135 @@
+.section{
+    display: flex;
+    height: 600px;
+    margin-left:250px;
+    margin-right:250px;
+}
+.leftpanel{
+    flex:2;
+    background-color: darkslategrey;
+}
+.rightpanel{
+    flex:2;
+    background-color:lightskyblue;
+}
+.h{
+    color: beige;
+    margin-left: 20px;
+    margin-top: 10px;
+}
+.h1{
+    margin-top: 10px;
+    color:azure;
+    margin-left:20px;
+}
+.about{
+    padding:5px;
+    display:flex;
+    width:90px;
+    background-color: lightsalmon;
+    color:antiquewhite;
+    border-radius:4px;
+    margin-left: 20px;
+    margin-top: 100px;
+}
+.info{
+    color:azure;
+    font-size: large;
+    margin-left:20px;
+}
+.socialmedia{
+    padding:5px;
+    display:flex;
+    width:120px;
+    background-color: lightsalmon;
+    color:antiquewhite;
+    border-radius:4px;
+    margin-left: 20px;
+    margin-top: 20px; 
+}
+.social{
+    margin-left: 20px;
+    color: aquamarine;
+    margin-bottom:5px;
+}
+.link{
+    text-decoration: none;
+    color:antiquewhite;
+}
+.link:hover{
+    background-color: brown;
+    cursor: pointer;
+}
+.skills{
+    padding:5px;
+    display:flex;
+    width:60px;
+    background-color:lightsalmon;
+    color:antiquewhite;
+    border-radius:4px;
+    margin-left: 20px;
+    margin-top: 20px; 
+}
+.list{
+    color:azure;
+}
+.img{
+    display:flex;
+    height:120px;
+    width: 100px;
+    justify-self:center;  
+    margin-top:10px;
+    border-radius: 100px;
+}
+.contacts{
+    padding:7px;
+    display:flex;
+    width:90px;
+    text-decoration:underline;
+    background-color:chocolate;
+    color:antiquewhite;
+    border-radius:9px;
+    justify-self: center;
+    margin-top: 10px; 
+}
+.address{
+    display: flex;
+    margin-left:20px;
+    font-size: large;
+    margin-bottom: 5px;
+    color:crimson;
+}
+.Address{
+    margin-left: 20px;
+    color:brown;
+}
+.personal{
+    padding:7px;
+    display:flex;
+    width:90px;
+    text-decoration:underline;
+    background-color:chocolate;
+    color:antiquewhite;
+    border-radius:9px;
+    justify-self: center;
+    margin-top: 10px;
+}
+.personal_info{
+    color:crimson;
+}
+.education{
+    padding:7px;
+    display:flex;
+    width:90px;
+    text-decoration:underline;
+    background-color:chocolate;
+    color:antiquewhite;
+    border-radius:9px;
+    justify-self: center;
+    margin-top: 10px;
+}
+.study{
+    margin-left: 20px;
+    color:crimson;
+}
+
